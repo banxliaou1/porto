@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#16170f"/>
+  <!-- Background glow -->
+  <circle cx="400" cy="300" r="260" fill="#c9ff3f" opacity="0.08"/>
+  <!-- Lightning bolt -->
+  <path d="M440 60 L280 320 L380 320 L360 540 L520 280 L420 280 Z" fill="#c9ff3f"/>
+  <!-- Wordmark area -->
+  <rect x="60" y="520" width="120" height="4" rx="2" fill="#c9ff3f" opacity="0.4"/>
+  <rect x="60" y="532" width="80" height="4" rx="2" fill="#c9ff3f" opacity="0.2"/>
+</svg>

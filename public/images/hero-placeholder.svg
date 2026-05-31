@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none">
+  <rect width="480" height="480" fill="#ebe8e0"/>
+  <!-- Abstract background shapes -->
+  <circle cx="380" cy="80" r="120" fill="#d8d4c7" opacity="0.6"/>
+  <circle cx="100" cy="400" r="160" fill="#d8d4c7" opacity="0.4"/>
+  <!-- Person silhouette -->
+  <ellipse cx="240" cy="160" rx="72" ry="72" fill="#7a7c70" opacity="0.35"/>
+  <path d="M128 420 C128 340 352 340 352 420" fill="#7a7c70" opacity="0.35"/>
+  <!-- Subtle grid overlay -->
+  <line x1="0" y1="160" x2="480" y2="160" stroke="#d8d4c7" stroke-width="1"/>
+  <line x1="0" y1="320" x2="480" y2="320" stroke="#d8d4c7" stroke-width="1"/>
+  <line x1="160" y1="0" x2="160" y2="480" stroke="#d8d4c7" stroke-width="1"/>
+  <line x1="320" y1="0" x2="320" y2="480" stroke="#d8d4c7" stroke-width="1"/>
+</svg>
